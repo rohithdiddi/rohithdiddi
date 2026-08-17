@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Rohith 👋
 
-<!--
-**rohithdiddi/rohithdiddi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Software Engineer with 4+ years building scalable Java/Spring Boot 
+microservices — currently exploring backend, cloud, and applied AI engineering 
+roles internationally.
 
-Here are some ideas to get you started:
+- 🔭 Currently building distributed backend systems and integrating LLM APIs 
+  into production services
+- 🌱 Deepening my hands-on experience with agentic AI engineering
+- 🌍 Open to relocation with visa sponsorship (Netherlands, Germany, Canada)
+- 💬 Ask me about Java, Spring Boot, AWS, Kafka, or LLM/OpenAI integration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech Stack**
+
+Java · Spring Boot · AWS · Docker · Kafka · React · PostgreSQL · MongoDB · OpenAI API
+
+📫 Reach me: rohithdiddi0@gmail.com | [LinkedIn](https://linkedin.com/in/rohith-diddi)
